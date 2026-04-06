@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>EcoZFM | Monitoramento Inteligente</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <img src="logo.png" class="logo">
+    <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#funciona">Como Funciona</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#mapa">Mapa</a></li>
+    </ul>
+</nav>
+
+<section id="inicio" class="hero">
+    <div class="hero-text">
+        <h1>Monitoramento Climático Inteligente</h1>
+        <p>Sistema em tempo real para prevenção de riscos ambientais na Zona Franca de Manaus.</p>
+        <button onclick="mostrarAlerta()">Simular Alerta</button>
+    </div>
+</section>
+
+<section id="funciona" class="funciona">
+<h2>Como o EcoZFM Funciona</h2>
+
+<div class="cards">
+    <div class="card">🌡 Sensores IoT<br><span>Coleta em tempo real</span></div>
+    <div class="card">🧠 IA Climática<br><span>Análise inteligente</span></div>
+    <div class="card">⚠ Alertas Preventivos<br><span>Proteção das indústrias</span></div>
+</div>
+</section>
+
+<section id="dashboard" class="dashboard">
+<h2>Dashboard Climático</h2>
+
+<div class="stats">
+    <div class="stat"><h3>Temperatura</h3><p id="temp">29°C</p></div>
+    <div class="stat"><h3>Umidade</h3><p id="umidade">75%</p></div>
+    <div class="stat alerta"><h3>Nível do Rio</h3><p id="rio">27.4m</p></div>
+</div>
+
+<canvas id="graficoRio"></canvas>
+</section>
+
+<section id="mapa" class="mapa">
+<h2>Mapa Ambiental</h2>
+<div id="map"></div>
+</section>
+
+<div id="alertaPopup" class="popup">
+    <div class="popup-box">
+        <h2>⚠ ALERTA DE ENCHENTE</h2>
+        <p>O Rio Negro atingiu nível crítico!</p>
+        <button onclick="fecharAlerta()">Fechar</button>
+    </div>
+</div>
+
+<footer>EcoZFM © 2026</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
